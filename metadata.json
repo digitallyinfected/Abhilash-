@@ -1,0 +1,5 @@
+{
+  "name": "Surya Gardens",
+  "description": "A community management app for Surya Gardens residents to track budgets, schedule meetings, and stay connected.",
+  "requestFramePermissions": ["notifications"]
+}
